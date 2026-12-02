@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "694422636875",
+    "firebase_url": "https://esterilmon-iot-default-rtdb.firebaseio.com",
+    "project_id": "esterilmon-iot",
+    "storage_bucket": "esterilmon-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:694422636875:android:e5c6cfe6386246a6a5c0ce",
+        "android_client_info": {
+          "package_name": "cl.inacap.esterilmoniot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0biKsOwL5cVOG5kNpgqEuMO4evZNSa4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

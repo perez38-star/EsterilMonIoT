@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Cabecera de sesión y seguridad -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="EsterilMon IoT · Bodega Estéril"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#0D47A1" />
+
+                <TextView
+                    android:id="@+id/tvUsuario"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Sesión: cargando..."
+                    android:textSize="12sp"
+                    android:textColor="#546E7A" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnCerrarSesion"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Salir"
+                android:textSize="12sp"
+                android:backgroundTint="#455A64"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Banner de estado normativo APE 1.4 -->
+        <TextView
+            android:id="@+id/tvEstadoBanner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ESPERANDO DATOS DE SENSOR..."
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="#607D8B"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Tarjeta de Temperatura y Humedad -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginEnd="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="TEMPERATURA"
+                    android:textSize="12sp"
+                    android:textColor="#78909C" />
+
+                <TextView
+                    android:id="@+id/tvTemperatura"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="-- °C"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="#263238"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Norma: 18–24 °C"
+                    android:textSize="11sp"
+                    android:textColor="#546E7A" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:padding="16dp"
+                android:layout_marginStart="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="HUMEDAD RELATIVA"
+                    android:textSize="12sp"
+                    android:textColor="#78909C" />
+
+                <TextView
+                    android:id="@+id/tvHumedad"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="-- %"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="#263238"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Norma: 30–50% HR"
+                    android:textSize="11sp"
+                    android:textColor="#546E7A" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Bloque de Control Autenticado de Alarma LED -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CONTROL DE ALARMA LED (GPIO 2 · TLS)"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#0D47A1"
+                android:layout_marginBottom="8dp" />
+
+            <Switch
+                android:id="@+id/switchLed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Activar prueba remota de LED"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/tvLedFisico"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Estado LED físico en ESP32: --"
+                android:textSize="13sp"
+                android:textColor="#37474F"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/tvUltimoControl"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Última acción remota: sin registros"
+                android:textSize="12sp"
+                android:textColor="#78909C"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Bloque de Almacenamiento y Consulta (Historial) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp">
+
+            <Button
+                android:id="@+id/btnGuardarHistorial"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:text="Registrar lectura actual en historial"
+                android:backgroundTint="#1565C0"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ÚLTIMOS 5 REGISTROS (FIREBASE)"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#546E7A"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:id="@+id/tvHistorial"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sin registros guardados aún."
+                android:textSize="13sp"
+                android:textColor="#37474F"
+                android:lineSpacingExtra="4dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

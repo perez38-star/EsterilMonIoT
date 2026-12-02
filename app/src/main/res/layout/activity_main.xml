@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:gravity="center"
+android:orientation="vertical"
+android:padding="28dp"
+android:background="#F5F7FA">
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="EsterilMon IoT"
+    android:textSize="28sp"
+    android:textStyle="bold"
+    android:textColor="#0D47A1" />
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Control Ambiental Estéril · APE 1.4"
+    android:textSize="14sp"
+    android:textColor="#546E7A"
+    android:layout_marginTop="4dp"
+    android:layout_marginBottom="32dp" />
+
+<EditText
+    android:id="@+id/etCorreo"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:hint="Correo institucional"
+    android:inputType="textEmailAddress"
+    android:background="@android:drawable/edit_text"
+    android:paddingHorizontal="14dp"
+    android:layout_marginBottom="14dp" />
+
+<EditText
+    android:id="@+id/etPassword"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:hint="Contraseña"
+    android:inputType="textPassword"
+    android:background="@android:drawable/edit_text"
+    android:paddingHorizontal="14dp"
+    android:layout_marginBottom="20dp" />
+
+<Button
+    android:id="@+id/btnIngresar"
+    android:layout_width="match_parent"
+    android:layout_height="52dp"
+    android:text="Iniciar sesión segura (TLS)"
+    android:backgroundTint="#0D47A1"
+    android:textColor="#FFFFFF" />
+
+<ProgressBar
+    android:id="@+id/progressLogin"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:visibility="gone"
+    android:layout_marginTop="16dp" />
+
+<TextView
+    android:id="@+id/tvEstadoSeguridad"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Acceso protegido · Norma ISO 27400"
+    android:textSize="12sp"
+    android:textColor="#78909C"
+    android:layout_marginTop="24dp" />
+
+</LinearLayout>
